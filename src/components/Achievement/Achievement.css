@@ -1,0 +1,49 @@
+.achievement{
+
+    padding:40px;
+}
+
+.achievement-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+    margin-top:40px;
+}
+
+.achievement-card{
+
+    background:#171028;
+
+    border:1px solid #8B5CF6;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    transition:.3s;
+}
+
+.achievement-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 20px rgba(139,92,246,.6);
+}
+
+.achievement-card h3{
+
+    color:#C084FC;
+
+    margin-bottom:12px;
+}
+
+.achievement-card p{
+
+    color:#d8d8d8;
+
+    line-height:1.6;
+}

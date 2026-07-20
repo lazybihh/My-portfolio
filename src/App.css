@@ -1,0 +1,12 @@
+body{
+    background: radial-gradient(circle at top, #2a154f 0%, #0b0717 45%);
+}
+#root{
+
+    width:100%;
+}
+
+html{
+
+    scroll-behavior:smooth;
+}

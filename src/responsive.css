@@ -1,0 +1,218 @@
+/* ===================================
+        TABLETS (992px)
+=================================== */
+
+@media (max-width:992px){
+
+    .hero{
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+        gap:50px;
+    }
+
+    .hero-text{
+
+        width:100%;
+    }
+
+    .buttons{
+
+        justify-content:center;
+    }
+
+    .hero-image img{
+
+        width:280px;
+    }
+
+}
+
+
+/* ===========================
+        Mobile (768px)
+=========================== */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    .navbar{
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding: 12px 8%;
+        gap: 0;
+    }
+
+    .logo{
+        font-size: 24px;
+    }
+
+    .hamburger{
+        display:flex;
+        flex-direction:column;
+        cursor:pointer;
+        gap:6px;
+    }
+
+    .hamburger span{
+        width:25px;
+        height:3px;
+        background:#B97CFF;
+        border-radius:2px;
+        transition:.3s;
+    }
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:50px;
+        right:20px;
+        background:#1a0f2e;
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+        border-radius:8px;
+        border:1px solid #2A1845;
+        z-index:999;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links li{
+        list-style: none;
+    }
+
+    .nav-links a{
+        font-size: 16px;
+        color:white;
+    }
+
+    /* Hero */
+
+    .hero{
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        padding: 60px 20px;
+        gap: 35px;
+    }
+
+    .hero-text{
+        width: 100%;
+    }
+
+    .hero h1{
+        font-size: 36px;
+    }
+
+    .hero h2{
+        font-size: 22px;
+    }
+
+    .hero p{
+        font-size: 15px;
+        line-height: 1.7;
+        max-width: 100%;
+    }
+
+    .buttons{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .btn,
+    .btn-outline{
+        padding: 12px 24px;
+    }
+
+    .hero-image img{
+        width: 220px;
+        height: 220px;
+    }
+
+    /* Sections */
+
+    .about,
+    .skills,
+    .education,
+    .projects,
+    .achievement,
+    .contact{
+        padding: 30px 20px;
+    }
+
+    /* Cards */
+
+    .project-container,
+    .skills-container,
+    .achievement-container{
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer */
+
+    .footer{
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .footer-links{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+}
+
+/* ===================================
+        SMALL PHONES (480px)
+=================================== */
+
+@media (max-width:480px){
+
+    .hero h1{
+
+        font-size:32px;
+    }
+
+    .hero h2{
+
+        font-size:20px;
+    }
+
+    .section-title{
+
+        font-size:28px;
+    }
+
+    .logo{
+
+        font-size:24px;
+    }
+
+    .project-card,
+    .skill-card,
+    .achievement-card,
+    .education-card,
+    .contact-card{
+
+        padding:18px;
+    }
+
+    .btn,
+    .btn-outline{
+
+        width:100%;
+
+        text-align:center;
+    }
+
+}
